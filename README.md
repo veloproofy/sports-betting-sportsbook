@@ -2,12 +2,6 @@
 
 ---
 
-## 📩 Contact Me on Telegram
-
-For inquiries, collaborations, or support, feel free to reach out:
-
-[![Telegram Contact](https://img.shields.io/badge/Telegram-Contact%20Me-blue?logo=telegram&style=for-the-badge)](https://t.me/cashblaze129)
-
 ## Screenshots
 ![WhatsApp Image 2025-01-21 at 12 01 32 AM](https://github.com/user-attachments/assets/80c60661-62dd-4eb0-bd2b-69a5ad54e72d)
 ![WhatsApp Image 2025-01-21 at 7 16 19 AM](https://github.com/user-attachments/assets/962c025e-4af9-4344-87d3-64a0a71ebaa1)
